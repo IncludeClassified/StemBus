@@ -1,0 +1,13 @@
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/CMakeFiles/
+/CMakeCache.txt
+/results/
+__pycache__/
+*.wav
+*.flac
+*.o
+*.a
+*.exe

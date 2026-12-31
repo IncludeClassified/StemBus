@@ -1,0 +1,255 @@
+{
+  "sourceRevision": "ccf0719487fcc8a80de024593767c18bf76017b9",
+  "publicBaseline": "0ccf683c9cb60b6d1416b8382db28d5e211aade7",
+  "files": [
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/StemwiseMixer.h",
+      "target": "include/StemwiseMixer.h",
+      "blob": "bbe4fe299a68161ac46744a781c8a87da5848914",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "6e5e796a0af02e593f6b873de33f1f3cd24de267b81c6f713a7466afe54789ab",
+      "note": "Includes BeatGridFlags.h instead of whole generated Android packet schema; no mixer behavior changed."
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/StemwiseMixer.cpp",
+      "target": "src/StemwiseMixer.cpp",
+      "blob": "88be91e55b16e2200ee7aa41adb88a307ab381d5",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "af5762e59c4ddd4501e82772d89db713161234c99321af486213a463293c477b"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/LateStemMixer.h",
+      "target": "include/LateStemMixer.h",
+      "blob": "cee85cc0d4049cc3207716ec639a3b0a93caa7b6",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "b89d92b25b51f721d4770d7930f6f9add34be8b015a203826067043f6e8723f1"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/LateStemMixer.cpp",
+      "target": "src/LateStemMixer.cpp",
+      "blob": "223f228bb4f60d61156dd370398ea657f61c5445",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "6932ffcc233ab8e54969195d81537ced89bde9d3a90559131402d6788f684c3e"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/StemwiseMultibus.h",
+      "target": "include/StemwiseMultibus.h",
+      "blob": "6b5078c77273bde6ac695d834562823be5914083",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "51fa80c817ea26c9eff2aea93d822a6c7ed523d1588108febec5434e99d75035",
+      "note": "Added matched cross-package include guard, no layout or values changed."
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/StemRoleLimits.h",
+      "target": "include/StemRoleLimits.h",
+      "blob": "4d268060f5941605bcd0885a8bb4b8b38fa94dbc",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "226648d2365f02ccc14071c2c8ebeb329b4be4de1aecbb8b3a1ba1371abf6930",
+      "note": "Added matched cross-package include guard, no layout or values changed."
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/native_engine/NativePlaybackLimits.h",
+      "target": "include/native_engine/NativePlaybackLimits.h",
+      "blob": "a363ddec061a3b3d1b5414b26686849fad106438",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "3ee4884680b16e94ee627f6f1a48f28fb9aba32373770ccb6ac9fde36165644a"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/LateStemMixControlMailbox.h",
+      "target": "include/LateStemMixControlMailbox.h",
+      "blob": "5da518ea9b1cde666cde88169c2270e308c260bc",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "c57017651661968fdec40e6743cb1bf295c0ce07e848157daa1468d08d575cac"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/GuardedAtomicSnapshot.h",
+      "target": "include/GuardedAtomicSnapshot.h",
+      "blob": "cca2dcd5f1f97c2e033133a52e63608b1d6004fd",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "5e05e1efcab297ab996fe292143e5eacaa820c17ec663730df46c6c72ef217c8"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/SpscTaggedMultibusRingBuffer.h",
+      "target": "include/SpscTaggedMultibusRingBuffer.h",
+      "blob": "1f6939bbd27210aab4acb8d5d260e85234429732",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "e191df90ed7fc35992e176117edd07383a02ef4cf8fbd809190d95dab2a54f7b"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/FinalPcmFrameTag.h",
+      "target": "include/FinalPcmFrameTag.h",
+      "blob": "d98fee1f79a191fbf105fafbe56bec56f6825ffc",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "8b3bc5119960ca6655ef894865a489a97fc3bdfdc2f993543cd5d56cf909850e"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/ImmutablePcmRunPool.h",
+      "target": "include/ImmutablePcmRunPool.h",
+      "blob": "675445d3570d3dd0de545f11d8aa73f0031c2a24",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "008d28b4ae6b155664c982abebe7ee3db422ae3b99eae216cd9d9e43d5580654"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/AudioMemoryAdmission.h",
+      "target": "include/AudioMemoryAdmission.h",
+      "blob": "60c80cdac3c2178e5ffa0cec671af95388a75d4e",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "3a0227aa8bfdf26f7ffb988a19190bdd186df6cb61b1607093a9a20e9223837e"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/NativeAudioOutputMultibusCallbackStage.h",
+      "target": "include/NativeAudioOutputMultibusCallbackStage.h",
+      "blob": "a722f15c13ecd8ecaf9daeff1a230e652fb68f73",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "dc45635391f034ed12dfb74fa80bcc72545da0a716fb5efa065841c70effcf1a"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/NativeAudioOutputMultibusCallbackStage.cpp",
+      "target": "src/NativeAudioOutputMultibusCallbackStage.cpp",
+      "blob": "9e2b8e0f17ea28edad45398e27cfb981d2bb6fbd",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "e190c7f60b2b99910cb27de6790d7d358dd68df3a75799c53f977bf85238b5d9"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/PresentationSpanJournal.h",
+      "target": "include/PresentationSpanJournal.h",
+      "blob": "6f5e79ead1e37d8ab615c114b1d378f70ce4a322",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "135722149c4e9e703da73f4ded6843bc7c18390e2386d8a97be2fe401946ac70"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/AudioTrace.h",
+      "target": "include/AudioTrace.h",
+      "blob": "fd6a6e7eedb3b16abc302b2eb11fcc5aa769ac61",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "10d569122cc10b764e236f16aa9de2959d987d17af52157914156156f869ad56"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/NativeAudioOutputFinalDeviceStage.h",
+      "target": "include/NativeAudioOutputFinalDeviceStage.h",
+      "blob": "71d73b735afa7cdf0309594f4433f9a0a1cc6de8",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "a271df05e4fb7a90bf34ed95e5703d08bded5f73486b1928770041361d052d41"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/NativeAudioOutputFinalDeviceStage.cpp",
+      "target": "src/NativeAudioOutputFinalDeviceStage.cpp",
+      "blob": "40636ddf267b309f2674db1cdfde5448b774f6d2",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "f086348767de75ec79c492789c804e46baf4524bd023009e60063746738aa1b3"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/MetronomeClick.h",
+      "target": "include/MetronomeClick.h",
+      "blob": "b3dad3065fec3bcb79e25c02bc30d97a87ca87f8",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "2c554b8c9cb37ccbaafea4a629670a9b83a95b8c45ce72634339e3756b1cb6cf"
+    },
+    {
+      "origin": "Test suite/native/StemwiseMixerTest.cpp",
+      "target": "tests/StemwiseMixerTest.cpp",
+      "blob": "69b6494ff5c423041c360f4f77f78b6e9e31535b",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "159bed87a766db008f804bc540c6f8d58eb8796dd1bcc6a1ad41ba917f6a3a1d",
+      "note": "Removed one leakage-estimator-only fixture and call; retains production mixer/metronome regressions."
+    },
+    {
+      "origin": "Test suite/native/LateStemMixerTest.cpp",
+      "target": "tests/LateStemMixerTest.cpp",
+      "blob": "35f377d24b391027df4dc8b7e83741da69d651db",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "d3d0fa27d760251b1f5f2912245846100fcf253113409ddb398e8f39bc2acd35",
+      "note": "Removed dependency and default-value assertion for platform wire type; portable mixer assertion remains."
+    },
+    {
+      "origin": "Test suite/native/LateStemMixControlMailboxTest.cpp",
+      "target": "tests/LateStemMixControlMailboxTest.cpp",
+      "blob": "df41fba4faf462db8ea55fa190a3cd4bbab00e25",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "1f53b0cbe418c695be1fdaabc51f574fbe1e4d814625950788a0e25572e1fc8c"
+    },
+    {
+      "origin": "Test suite/native/SpscTaggedMultibusRingBufferTest.cpp",
+      "target": "tests/SpscTaggedMultibusRingBufferTest.cpp",
+      "blob": "e7615598b0567b72872a03387933efaafe241112",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "5bf05a90377fa08f553f354dae480d3b20f31058568eaea7bde0a063d60ba700"
+    },
+    {
+      "origin": "Test suite/native/AllocationProbeAttributes.h",
+      "target": "tests/AllocationProbeAttributes.h",
+      "blob": "7c2f418dac6851216ca3ba24b8b943a531e415e2",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "a47063d9e78002a1f5444ff2c8f553bfe7a9f78be92458522b9f0b9f6a9664c9"
+    },
+    {
+      "origin": "Test suite/native/MergerKnownAnswer.h",
+      "target": "tests/MergerKnownAnswer.h",
+      "blob": "5d082eb056dae04cfab86b37b535c034749a3205",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "47b58bc316d68d1cae5b505ad6ad7151aaa6f8c8563cc8726f28fae5bdbae033"
+    },
+    {
+      "origin": "Test suite/native/NativeAudioOutputMultibusCallbackStageTest.cpp",
+      "target": "tests/NativeAudioOutputMultibusCallbackStageTest.cpp",
+      "blob": "e432549697c495844995898b347e4c556d36a457",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "9679767de99a5b177f9adde00ccca6501f0533fe939ce450e8eb4e0784af3951",
+      "note": "Removed only AudibleTimelineHistory dependency and device-history-specific assertions; callback/tag tests remain."
+    },
+    {
+      "origin": "Test suite/native/AllocationProbeOperators.inc",
+      "target": "tests/AllocationProbeOperators.inc",
+      "blob": "0a86f9ebfe96b4970f01acb44320b429b57a3bff",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "81e30b92a97fd4c155d05686b27520c6a0f440eaba990ccf7bb340954e79c2b9"
+    },
+    {
+      "origin": "Test suite/native/AlignedAllocationProbeOperators.inc",
+      "target": "tests/AlignedAllocationProbeOperators.inc",
+      "blob": "ce4c5b0032f6badd435c75dfcc9028a5c29d2198",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "24c5e919d5b1885b26874c4d0d5c172729ab6f5aac2a1835c06baeea6f69d982"
+    },
+    {
+      "origin": "StemWise/audio-engine/src/main/cpp/NativePacketSchema.h",
+      "target": "include/BeatGridFlags.h",
+      "blob": "4378551458906832f24bb7c8f0cfeb5d379509e2",
+      "note": "Subset of four exact constants only; full generated Android packet schema excluded.",
+      "identicalToPublicBaseline": false,
+      "candidateSha256": "94b8cc6eb7620feb8888b7bcbdd39cdea6df3445e5beb70c2719034d6017bb68"
+    },
+    {
+      "origin": "Test suite/host/merger_math.py",
+      "target": "tests/oracle/merger_math.py",
+      "blob": "d365023e9050906e35216d8f060626c21337f2d4",
+      "note": "Fixture path and ignored build/oracle-work scratch path adapted; baseline oracle logic and values identical.",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "ae42e75929ccc8ec0437e3a26a9505f1b5256132c1c368ac3711323cb221dcd6"
+    },
+    {
+      "origin": "Test suite/android/fixtures/merger-oracle.json",
+      "target": "tests/oracle/merger-oracle.json",
+      "blob": "30f23b59f167aca2c62d6e27a007561bc1578693",
+      "note": "Synthetic arithmetic cases; baseline identical.",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "b9f66a2f573309230e9495dd645206655a0b35d6e7a64cec24f24a861cae0adc"
+    },
+    {
+      "origin": "LICENSE",
+      "target": "LICENSE",
+      "blob": "a511b7fc75fbd45662fae5f090aaed93391118cf",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "20ed71730eb745d873c9b991a81b25d553d7486d4738ba3f0d06a63974f34415",
+      "note": "Public baseline MIT attribution preserved"
+    },
+    {
+      "origin": "public-demo/native_mixer_demo.cpp",
+      "target": "examples/native_mixer_demo.cpp",
+      "blob": "921213411e00d45cc7307f23566ef9d960596dc3",
+      "identicalToPublicBaseline": true,
+      "candidateSha256": "795590e582e562bf8bb26f835f287fa44bf4f5b79f4229ddc1bb9bc221752b84",
+      "note": "Original generated-tone demo from baseline, latest endpoint fields explicitly forwarded."
+    }
+  ]
+}

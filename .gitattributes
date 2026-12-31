@@ -1,0 +1,2 @@
+# Preserve source and audit manifest bytes in every checkout.
+* -text

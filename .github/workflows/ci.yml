@@ -1,0 +1,23 @@
+name: Portable mixer
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: cmake -S . -B build-cmake -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build-cmake --parallel 2
+      - run: ctest --test-dir build-cmake --output-on-failure
+      - name: Verify installed archive and headers from independent consumer
+        run: |
+          cmake --install build-cmake --prefix "$RUNNER_TEMP/mixer-prefix"
+          mkdir -p "$RUNNER_TEMP/mixer-consumer"
+          cp examples/installed-consumer/CMakeLists.txt examples/native_mixer_demo.cpp "$RUNNER_TEMP/mixer-consumer/"
+          cmake -S "$RUNNER_TEMP/mixer-consumer" -B "$RUNNER_TEMP/mixer-consumer-build" -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/mixer-prefix"
+          cmake --build "$RUNNER_TEMP/mixer-consumer-build" --parallel 2
+          ctest --test-dir "$RUNNER_TEMP/mixer-consumer-build" --output-on-failure

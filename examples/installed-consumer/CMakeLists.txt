@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.20)
+project(InstalledMixerConsumer LANGUAGES CXX)
+find_package(StemWiseMixer CONFIG REQUIRED)
+# This project can be copied with native_mixer_demo.cpp to any unrelated directory.
+set(DEMO_SOURCE "${CMAKE_CURRENT_SOURCE_DIR}/native_mixer_demo.cpp")
+if(NOT EXISTS "${DEMO_SOURCE}")
+    set(DEMO_SOURCE "${CMAKE_CURRENT_SOURCE_DIR}/../native_mixer_demo.cpp")
+endif()
+add_executable(installed_mixer_demo "${DEMO_SOURCE}")
+target_link_libraries(installed_mixer_demo PRIVATE StemWise::Mixer)
+set_target_properties(installed_mixer_demo PROPERTIES CXX_EXTENSIONS OFF)
+enable_testing()
+add_test(NAME installed_mixer_demo COMMAND installed_mixer_demo "${CMAKE_CURRENT_BINARY_DIR}/demo-output")
