@@ -97,3 +97,5 @@ This standalone first-party extraction is distributed under MIT, retaining the I
 ## Using both native libraries
 
 The mixer and DSP can be linked into one C++20 consumer. A local clean CMake 3.31.6 test against both installed packages passed in both public-header include orders. See the [combined consumer](https://github.com/IncludeClassified/ElasticAudioDSP/tree/main/tests/combined-consumer) for the commands; this tests coexistence, not audio-device scheduling.
+
+For a working audio pipeline rather than header coexistence alone, [run the chained synthetic PCM integration](https://github.com/IncludeClassified/ElasticAudioDSP/tree/ddf78f5fb8544250e613088cb1b93abdad832c74/examples/chained-consumer). It builds against both v0.1.0 installations and verifies 16,384 output frames, exact authored beat onset mapping and 8,192 safe Original fallback frames in an offline Linux fixture.
