@@ -1,4 +1,12 @@
-# StemWise Mixer
+# StemBus
+
+[![Build and tests](https://github.com/IncludeClassified/StemBus/actions/workflows/ci.yml/badge.svg)](https://github.com/IncludeClassified/StemBus/actions/workflows/ci.yml)
+
+**Build responsive stem players without rebuilding a real-time mixing engine.**
+
+For practice tools, accessibility mixers and interactive audio applications, separate control of aligned vocals, accompaniment and stems is useful only when transitions are predictable. StemBus supplies the portable PCM mixing layer with owned control snapshots, gain ramps, tagged ring-buffer primitives and safe Original fallback. The supplied compiler-host checks cover all 512 stem subsets, 45 gain endpoints and 167 exact arithmetic cases with zero observed mismatches.
+
+The existing CMake package and C++ symbols are kept unchanged to preserve the tested integration API.
 
 A C++20 static library for consuming already-aligned stereo PCM buses, not a music player or file decoder. Extracted from StemWise's actual native render and callback mixer, with no third-party runtime library required. Up to nine stem buses (eight named target parts plus a remaining bus) and one Original stereo bus share a timeline. The caller owns decoding, synchronized resampling, source selection, and lifecycle.
 
@@ -33,7 +41,7 @@ The synthetic demo writes two one-second 48 kHz stereo PCM WAV files and a JSON 
 
 ### Use as a library
 
-The CMake target is `StemWise::Mixer` (include the source tree with `add_subdirectory`). The static archive has no Android runtime dependency. Related projects are [StemWise-Source](https://github.com/IncludeClassified/StemWise-Source) for the PC alignment engine, and [StemWise-DSP](https://github.com/IncludeClassified/StemWise-DSP) for the separate native DSP extraction. To install and use an installed package:
+The CMake target is `StemWise::Mixer` (include the source tree with `add_subdirectory`). The static archive has no Android runtime dependency. Related projects are [SungAlign](https://github.com/IncludeClassified/SungAlign) for the PC alignment engine, and [StemWise-DSP](https://github.com/IncludeClassified/ElasticAudioDSP) for the separate native DSP extraction. To install and use an installed package:
 
 ```sh
 cmake --install build-cmake --prefix /path/to/stemwise-mixer
@@ -80,7 +88,7 @@ Current local evidence (Linux x86-64, GCC 14.2.0, C++20, optimized build, 31 Dec
 - Owned Original fallback, metronome and declick behavior, concurrent mailbox publication tests (200,000 publications), tagged-ring metadata/lease invariants, callback consumption with a held publisher, and the standalone final guard.
 - Generated one-second PCM: Original RMS 0.11134092, adjusted Stems RMS 0.08953324, difference RMS 0.05126753, at 48,000 stereo frames.
 
-These are Linux host checks of the C++ library, not Android/Xbox qualification, device latency or scheduler guarantees, a hard-real-time proof, hearing tests, a FLAC/WavPack decoder, a stem separation model, a streaming service, or evidence for every compiler/CPU. The Linux CMake and installed-consumer paths were actually executed. Future CI runs should be checked separately. The tests do not qualify an external DSP or device integration.
+These are Linux host checks of the C++ library, not Android/Xbox qualification, device latency or scheduler guarantees, a hard-real-time proof, hearing tests, a FLAC/WavPack decoder, a stem separation model, a streaming service, or evidence for every compiler/CPU. The Linux CMake and installed-consumer paths were actually executed. The predecessor revision also passed hosted GitHub Actions; the live workflow reports the current result. The tests do not qualify an external DSP or device integration.
 
 ## License and provenance
 
@@ -88,4 +96,4 @@ This standalone first-party extraction is distributed under MIT, retaining the I
 
 ## Using both native libraries
 
-The mixer and DSP can be linked into one C++20 consumer. A local clean CMake 3.31.6 test against both installed packages passed in both public-header include orders. See the [combined consumer](https://github.com/IncludeClassified/StemWise-DSP/tree/main/tests/combined-consumer) for the commands; this tests coexistence, not audio-device scheduling.
+The mixer and DSP can be linked into one C++20 consumer. A local clean CMake 3.31.6 test against both installed packages passed in both public-header include orders. See the [combined consumer](https://github.com/IncludeClassified/ElasticAudioDSP/tree/main/tests/combined-consumer) for the commands; this tests coexistence, not audio-device scheduling.
